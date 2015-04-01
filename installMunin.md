@@ -1,6 +1,6 @@
 Install munin to get some statistics.
 
-You need a webserver, so that you can see the statistics. Read [installApache2](../installApache2)
+You need a webserver, so that you can see the statistics. Read [installApache2](installApache2)
 
 ## install
 
