@@ -19,10 +19,10 @@ http://www.wlan-partner.com/hotspot-loesungen/wlan-access-portal/
 
 Please (really!) see the following pages. There is already numerous documentation and it will follow a lot more. If you need more information, please do not hesitate to contact us (see section above):
 
-1. [Idea] and Goal of the Project, also some abbreviations
-2. [Services] and Daemons, which needed to be installed
-3. [ToDo], please read it, if you are wondering, why something does not work or if you want to contribute
+1. [Idea](../Idea) and Goal of the Project, also some abbreviations
+2. [Services](../Services) and Daemons, which needed to be installed
+3. [ToDo](../ToDo), please read it, if you are wondering, why something does not work or if you want to contribute
 
 # Installation from scratch
 
-See [Install].
+See [Install](../Install).
