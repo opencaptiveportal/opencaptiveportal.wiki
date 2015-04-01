@@ -5,13 +5,17 @@ This page gives an overview of the services and daemons, which have to run on th
 The services are divided into "packages", but interact.
 The following daemons must be installed and configured.
 
+Table of contents:
+<wiki:toc max_depth="2" />
+
+
 # Install
 
 ## Routing and iptables
 
 The iptables have two functions:
 
-* Allow VPN connections to the Universities ([http://www.switch.ch/mobile/classic/ SWITCHconnect Classic])
+* Allow VPN connections to the Universities ([SWITCHconnect Classic](http://www.switch.ch/mobile/classic/))
 * If a user has selected a WISP (wlan Internet Service Provider) by clicking on an iframe, the following packets will be marked in iptables (with the MARK target). With policy based routing we can then route these packets based on the MARK through a specific GRE tunnel. Each WISP has an own GRE tunnel. 
 
 The iptables are build with a template file within the django framework. When booting the machine, the hole iptables have to be created and applied. When a user clicks on an iframe to establish a connection to a WISP, only one iptables rule is added. This is done with django (see "landing page").
@@ -38,7 +42,7 @@ There a SWITCHconnect Classic user just need to start the VPN client and does no
 
 ## Landing page
 
-The landing page is not only the "website", which you can see at the beginning of your wlan session. It is also the middleware to configure the iptables and keeps track about the active users. The landing page is written in python with the [http://www.djangoproject.com/ django framework].
+The landing page is not only the "website", which you can see at the beginning of your wlan session. It is also the middleware to configure the iptables and keeps track about the active users. The landing page is written in python with the [django framework](http://www.djangoproject.com/).
 
 Here we will explain the different functions:
 
@@ -53,8 +57,8 @@ Add a route, if a user clicks on an iframe or deletes a route, if a user clicks 
 
 As said earlier the landing page is made with the django framework. Django comes with a developement http server, but for productive use we will install a "real" http server. This http server will act as proxy between the http request from the users to the python django daemon. We will show how this can be accomplished with apache2 and fastcgi. So we habe the two parts 
 
-* [installApache2](../installApache2)
-* [installLandingpage](../installLandingpage)
+* [installApache2](installApache2)
+* [installLandingpage](installLandingpage)
 
 
 ## XML RPC
@@ -78,7 +82,7 @@ You can use whatever DNS resolver you want. We use bind9, for installation and a
 
 You can use munin for basic monitoring of the system heath.
 
-* [installMunin](../installMunin)
+* [installMunin](installMunin)
 
 ### Ntop
 
