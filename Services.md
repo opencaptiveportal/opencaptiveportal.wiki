@@ -5,10 +5,6 @@ This page gives an overview of the services and daemons, which have to run on th
 The services are divided into "packages", but interact.
 The following daemons must be installed and configured.
 
-Table of contents:
-<wiki:toc max_depth="2" />
-
-
 # Install
 
 ## Routing and iptables
