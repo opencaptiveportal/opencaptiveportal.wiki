@@ -1,6 +1,6 @@
 # Introduction
 
-This project aims at creating a captive portal framework mainly for public wireless networks within the [SWITCH PWLAN](http://www.switch.ch/mobile/pwlan/) project. The portal supports multiple uplink providers. It is mainly based on iptables and a web application.
+This project aims at creating a captive portal framework mainly for public wireless networks within the [SWITCH PWLAN](https://www.switch.ch/connect/features/pwlan/) project. The portal supports multiple uplink providers. It is mainly based on iptables and a web application.
 
 
 # Contact
